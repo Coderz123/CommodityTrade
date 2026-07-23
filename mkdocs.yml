@@ -1,0 +1,157 @@
+site_name: CommodityTrade Enterprise Specification
+site_description: Enterprise architecture and requirements specification for a global commodity trading and procurement platform
+site_url: https://coderz123.github.io/CommodityTrade/
+repo_url: https://github.com/Coderz123/CommodityTrade
+repo_name: Coderz123/CommodityTrade
+edit_uri: edit/main/docs/
+docs_dir: docs
+site_dir: site
+strict: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.action.edit
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/earth
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+extra_javascript:
+  - assets/javascripts/mermaid.mjs
+
+copyright: CommodityTrade enterprise specification
+
+nav:
+  - Home: index.md
+  - Modules:
+      - Catalogue: modules/README.md
+      - "01. Product Vision & Scope": modules/01-product-vision-and-scope.md
+      - "02. Business Domain Model": modules/02-business-domain-model.md
+      - "03. Authentication Module": modules/03-authentication.md
+      - "04. User Management": modules/04-user-management.md
+      - "05. Organization Module": modules/05-organization-management.md
+      - "06. Role-Based Access Control (RBAC)": modules/06-role-based-access-control.md
+      - "07. Marketplace Module": modules/07-marketplace.md
+      - "08. Inventory & Production Management": modules/08-inventory-and-production-management.md
+      - "09. Workflow Engine & Business Process Management": modules/09-workflow-engine-and-business-process-management.md
+      - "10. Deal Workspace & Transaction Management": modules/10-deal-workspace-and-transaction-management.md
+      - "11. Commercial Decisions & Negotiation Management": modules/11-commercial-decisions-and-negotiation-management.md
+      - "12. Contract Management": modules/12-contract-management.md
+      - "13. Document & Records Management": modules/13-document-and-records-management.md
+      - "14. Payment & Financial Settlement": modules/14-payment-and-financial-settlement.md
+      - "15. Logistics & Shipment Management": modules/15-logistics-and-shipment-management.md
+      - "16. Quality Assurance, Laboratory & Inspection Management": modules/16-quality-assurance-laboratory-and-inspection-management.md
+      - "17. Compliance, Risk & Regulatory Management": modules/17-compliance-risk-and-regulatory-management.md
+      - "18. Case, Claims & Dispute Management": modules/18-case-claims-and-dispute-management.md
+      - "19. Notifications, Communications & Collaboration": modules/19-notifications-communications-and-collaboration.md
+      - "20. Reporting, Analytics & Business Intelligence": modules/20-reporting-analytics-and-business-intelligence.md
+      - "21. Platform Administration & Tenant Management": modules/21-platform-administration-and-tenant-management.md
+      - "22. Integration, API & External Connectivity": modules/22-integration-api-and-external-connectivity.md
+      - "23. Enterprise Data Architecture & Information Model": modules/23-enterprise-data-architecture-and-information-model.md
+      - "24. Microservice Architecture & Service Decomposition": modules/24-microservice-architecture-and-service-decomposition.md
+      - "25. Infrastructure, Deployment & Cloud Architecture": modules/25-infrastructure-deployment-and-cloud-architecture.md
+      - "26. Security Architecture & Zero Trust Framework": modules/26-security-architecture-and-zero-trust-framework.md
+      - "27. Non-Functional Requirements & Quality Attributes": modules/27-non-functional-requirements-and-quality-attributes.md
+      - "28. Enterprise Governance, Delivery & Operating Model": modules/28-enterprise-governance-delivery-and-operating-model.md
+  - Recommendations:
+      - Catalogue: recommendations/README.md
+      - "01. Product Vision & Scope": recommendations/01-product-vision-and-scope-recommendations.md
+      - "02. Business Domain Model": recommendations/02-business-domain-model-recommendations.md
+      - "03. Authentication Module": recommendations/03-authentication-recommendations.md
+      - "04. User Management": recommendations/04-user-management-recommendations.md
+      - "05. Organization Module": recommendations/05-organization-management-recommendations.md
+      - "06. Role-Based Access Control (RBAC)": recommendations/06-role-based-access-control-recommendations.md
+      - "07. Marketplace Module": recommendations/07-marketplace-recommendations.md
+      - "08. Inventory & Production Management": recommendations/08-inventory-and-production-management-recommendations.md
+      - "09. Workflow Engine & Business Process Management": recommendations/09-workflow-engine-and-business-process-management-recommendations.md
+      - "10. Deal Workspace & Transaction Management": recommendations/10-deal-workspace-and-transaction-management-recommendations.md
+      - "11. Commercial Decisions & Negotiation Management": recommendations/11-commercial-decisions-and-negotiation-management-recommendations.md
+      - "12. Contract Management": recommendations/12-contract-management-recommendations.md
+      - "13. Document & Records Management": recommendations/13-document-and-records-management-recommendations.md
+      - "14. Payment & Financial Settlement": recommendations/14-payment-and-financial-settlement-recommendations.md
+      - "15. Logistics & Shipment Management": recommendations/15-logistics-and-shipment-management-recommendations.md
+      - "16. Quality Assurance, Laboratory & Inspection Management": recommendations/16-quality-assurance-laboratory-and-inspection-management-recommendations.md
+      - "17. Compliance, Risk & Regulatory Management": recommendations/17-compliance-risk-and-regulatory-management-recommendations.md
+      - "18. Case, Claims & Dispute Management": recommendations/18-case-claims-and-dispute-management-recommendations.md
+      - "19. Notifications, Communications & Collaboration": recommendations/19-notifications-communications-and-collaboration-recommendations.md
+      - "20. Reporting, Analytics & Business Intelligence": recommendations/20-reporting-analytics-and-business-intelligence-recommendations.md
+      - "21. Platform Administration & Tenant Management": recommendations/21-platform-administration-and-tenant-management-recommendations.md
+      - "22. Integration, API & External Connectivity": recommendations/22-integration-api-and-external-connectivity-recommendations.md
+      - "23. Enterprise Data Architecture & Information Model": recommendations/23-enterprise-data-architecture-and-information-model-recommendations.md
+      - "24. Microservice Architecture & Service Decomposition": recommendations/24-microservice-architecture-and-service-decomposition-recommendations.md
+      - "25. Infrastructure, Deployment & Cloud Architecture": recommendations/25-infrastructure-deployment-and-cloud-architecture-recommendations.md
+      - "26. Security Architecture & Zero Trust Framework": recommendations/26-security-architecture-and-zero-trust-framework-recommendations.md
+      - "27. Non-Functional Requirements & Quality Attributes": recommendations/27-non-functional-requirements-and-quality-attributes-recommendations.md
+      - "28. Enterprise Governance, Delivery & Operating Model": recommendations/28-enterprise-governance-delivery-and-operating-model-recommendations.md
+  - Architecture:
+      - Guide: architecture/README.md
+      - Platform Overview: architecture/platform-overview.md
+      - Trade Lifecycle: architecture/trade-lifecycle.md
+      - Reference Deployment Topology: architecture/reference-deployment-topology.md
+  - Source Material:
+      - Business Domain Model: product/business-domain-model-source.md
+      - Functional Requirements: product/functional-requirements-source.md
+  - Appendices:
+      - Documentation Standards: appendices/documentation-standards.md
+      - Original Repository Layout: appendices/original-repository-layout.md
